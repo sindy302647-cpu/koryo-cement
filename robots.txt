@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sindy302647-cpu.github.io/koryo-cement/sitemap.xml
