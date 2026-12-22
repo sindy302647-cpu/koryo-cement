@@ -78,12 +78,15 @@
     display: flex; align-items: center; justify-content: space-between; gap: 12px;
     height: 58px;
   }
-  .logo { display: flex; align-items: center; gap: 9px; text-decoration: none; font-weight: 800; letter-spacing: -0.02em; font-size: 18px; }
+  .logo { display: flex; align-items: center; gap: 9px; text-decoration: none; font-weight: 800; letter-spacing: -0.02em; font-size: 18px; white-space: nowrap; }
   .logo-mark {
     width: 30px; height: 30px; border-radius: 8px; background: var(--orange);
-    display: grid; place-items: center; color: var(--navy-900); font-size: 16px; font-weight: 900;
+    display: grid; place-items: center; color: var(--navy-900); font-size: 16px; font-weight: 900; flex: 0 0 auto;
   }
   .logo small { font-size: 11px; font-weight: 600; color: var(--concrete-300); letter-spacing: 0.02em; margin-left: 2px; }
+  @media (max-width: 560px) {
+    .logo small { display: none; }
+  }
   .top-phone {
     display: inline-flex; align-items: center; gap: 7px;
     background: var(--orange); color: var(--navy-900);
@@ -365,7 +368,6 @@
     .hero-cta { grid-template-columns: 1fr; }
     .strip-item span { font-size: 11px; }
     .field-row { grid-template-columns: 1fr; }
-    .logo small { display: none; }
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
